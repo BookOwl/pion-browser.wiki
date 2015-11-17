@@ -1,5 +1,6 @@
 Installing Pion is really simple, just follow these instructions:
-1. Go to the [Pion repository home page](https://github.com/BookOwl/pion-browser) and download the repository as a zip.
+
+1. Go to the [Pion releases page](https://github.com/BookOwl/pion-browser/releases/) and download the latest release as a zip.
 
 2. Extract the zip you just downloaded. Remember where.
 
